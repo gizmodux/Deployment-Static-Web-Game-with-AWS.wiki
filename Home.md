@@ -1,6 +1,6 @@
 Welcome to the Deployment-Static-Web-Game-with-AWS wiki!
 
-This our Architectture Topology AWS
+This our Topology on AWS
 
 ![Screenshot (373)](https://user-images.githubusercontent.com/60961205/224503667-ad9d558d-e9d6-4c28-82c0-6a299093497a.png)
 
